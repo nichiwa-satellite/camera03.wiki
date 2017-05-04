@@ -12,3 +12,6 @@ Processor Architectureの表のうち、
 となっているモノをダウンロードする。
 ※執筆時点(2017/04/15)では表のトップ。
 ダウンロードを行う際は、Commentsに記載されている、setup executableのリンクからインストーラを取得する。
+
+USB-TO-TTL用のドライバ
+http://www.instructables.com/id/Usb-to-SerialTTL-adapter/
